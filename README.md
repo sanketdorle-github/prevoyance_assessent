@@ -330,22 +330,6 @@ npm run preview
 
 ---
 
-# 📁 Environment Variables
-
-## Backend (`backend/.env`)
-
-```env
-PORT=5000
-DATABASE_URL=postgresql://YOUR_USERNAME:YOUR_PASSWORD@localhost:5432/task_management
-```
-
-## Frontend (`frontend/.env`)
-
-```env
-VITE_API_URL=http://localhost:5000/api
-```
-
----
 
 # 👨‍💻 Author
 
