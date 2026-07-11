@@ -132,9 +132,14 @@ Add the following:
 
 ```env
 PORT=5000
-DATABASE_URL=postgresql://YOUR_USERNAME:YOUR_PASSWORD@localhost:5432/task_management
-```
+NODE_ENV=development
 
+# PostgreSQL connection
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=task_management
+DB_USER=postgres
+DB_PASSWORD=postgres
 Replace:
 
 - `YOUR_USERNAME` with your PostgreSQL username.
