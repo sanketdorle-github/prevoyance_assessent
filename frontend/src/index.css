@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --canvas: #F7F8FA;
+  --surface: #FFFFFF;
+  --ink: #1C2333;
+  --ink-soft: #5B6478;
+  --ink-faint: #9AA2B1;
+  --line: #E3E6EC;
+  
+  --brand: #3454D1;
+  --brand-hover: #2A44B0;
+  --brand-soft: #EEF1FC;
+  
+  --success: #1F9D6B;
+  --success-soft: #E7F6EF;
+  
+  --danger: #E2574C;
+  --danger-hover: #C9463C;
+  --danger-soft: #FCEAE8;
+  
+  --warning: #E8A23D;
+  --warning-soft: #FCF3E4;
+  
+  --low: #7C8798;
+  --low-soft: #EEF0F3;
+}
+
+html.dark {
+  --canvas: #0B0F19;
+  --surface: #161D30;
+  --ink: #F3F4F6;
+  --ink-soft: #9CA3AF;
+  --ink-faint: #6B7280;
+  --line: #242F47;
+  
+  --brand: #4D6DF3;
+  --brand-hover: #6E88FA;
+  --brand-soft: #1E294B;
+  
+  --success: #10B981;
+  --success-soft: #064E3B;
+  
+  --danger: #EF4444;
+  --danger-hover: #F87171;
+  --danger-soft: #451A1A;
+  
+  --warning: #F59E0B;
+  --warning-soft: #45290E;
+  
+  --low: #9CA3AF;
+  --low-soft: #1F2937;
+}
+
+@layer base {
+  html {
+    font-family: 'Inter', sans-serif;
+  }
+  body {
+    @apply bg-canvas text-ink antialiased;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+  h1, h2, h3 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+  .font-mono-data {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Simple fade/scale transition for modal */
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: scale(0.97) translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+.animate-modal-in {
+  animation: modal-in 0.15s ease-out;
+}
